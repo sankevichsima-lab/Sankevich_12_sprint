@@ -43,7 +43,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5.5.1
         with: 
-          images: sanseraf1m/Sankevich_12_sprint
+          images: sanseraf1m/sankevich_12_sprint
       
       - name: Build and push Docker Image
         uses: docker/build-push-action@v5
